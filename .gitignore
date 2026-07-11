@@ -1,28 +1,85 @@
+# ==========================
 # Python
+# ==========================
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.pyo
 .venv/
+venv/
+env/
+
+# ==========================
+# Distribution / Packaging
+# ==========================
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ==========================
+# Jupyter
+# ==========================
 .ipynb_checkpoints/
 
-# Data
+# ==========================
+# Data (large files)
+# ==========================
 data/raw/
 data/processed/
+data/breizhcrops/
 
-# Outputs
+# ==========================
+# Outputs (generated)
+# ==========================
 outputs/
 
-# Models
-models/
+# ==========================
+# Trained Model Artifacts
+# ==========================
+*.pth
+*.pkl
+*.h5
+*.onnx
+*.joblib
 
-# VS Code
+# ==========================
+# Raster / Geospatial
+# ==========================
+*.tif
+*.tiff
+*.jp2
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# ==========================
+# IDE / Editor
+# ==========================
 .vscode/
+.idea/
+*.swp
+*.swo
+*~
 
-# Egg files
-*.egg-info/
-
-# Logs
-*.log
-
+# ==========================
 # OS
+# ==========================
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# ==========================
+# Environment
+# ==========================
+.env
+.env.local
+
+# ==========================
+# Logs
+# ==========================
+*.log
+logs/

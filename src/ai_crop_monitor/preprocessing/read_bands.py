@@ -8,7 +8,7 @@ Project : AI Crop Monitoring
 from pathlib import Path
 import rasterio
 
-from configs.paths import SENTINEL_DIR
+from ai_crop_monitor.config.paths import SENTINEL_DIR
 
 
 def get_safe_folder():

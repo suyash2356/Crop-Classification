@@ -6,6 +6,9 @@ Download the BreizhCrops FRH04 dataset using the official Python package.
 import os
 import sys
 
+from ai_crop_monitor.config.paths import BREIZHCROPS_DIR
+
+
 def main():
     try:
         import breizhcrops as bzh
@@ -16,7 +19,7 @@ def main():
 
     # Choose region and root folder
     region = "frh04"          # main dataset split used in examples
-    root_dir = "breizhcrops_dataset"  # folder where data will be stored
+    root_dir = str(BREIZHCROPS_DIR)
 
     print(f"Initializing BreizhCrops dataset for region='{region}'...")
     dataset = bzh.BreizhCrops(

@@ -3,10 +3,16 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ai_crop_monitor"
+name = "ai-crop-monitor"
 version = "0.1.0"
 description = "AI Crop Monitoring using Sentinel-2 imagery"
 requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "rasterio",
+]
 
-[tool.setuptools]
-packages = ["configs", "src"]
+[tool.setuptools.packages.find]
+where = ["src"]

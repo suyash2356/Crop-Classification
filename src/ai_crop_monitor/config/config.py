@@ -1,5 +1,7 @@
 """
 Project Configuration File
+
+All project-wide constants live here.
 """
 
 # Coordinate Reference System (Nashik, Maharashtra)

@@ -4,7 +4,7 @@ RGB Composite Utilities
 
 import numpy as np
 import matplotlib.pyplot as plt
-from src.preprocessing.image_processing import contrast_stretch
+from ai_crop_monitor.preprocessing.image_processing import contrast_stretch
 
 def normalize_band(band):
     """
@@ -52,7 +52,7 @@ def show_rgb(
     plt.tight_layout()
 
     plt.show()
-    
+
 def create_enhanced_rgb(red, green, blue):
     """
     Create contrast-enhanced RGB composite.
@@ -83,4 +83,4 @@ def create_false_color(nir, red, green):
 
     fcc = np.dstack((nir, red, green))
 
-    return fcc    
+    return fcc
